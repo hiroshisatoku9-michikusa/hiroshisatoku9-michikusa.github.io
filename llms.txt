@@ -1,0 +1,80 @@
+# Hiroshi Sato (佐藤 仁) — essays
+
+> Hiroshi Sato is a graphic and behavioral designer on Ishigaki Island (石垣島), Okinawa, Japan, who runs Michikusa Bunko (みちくさ文庫), a small private library that is also his design studio. He writes essays on Medium about design, place and locality, rules and norms, AI and human writing, and time and the self. A thread through the essays: absence, gaps, and incompleteness are often what make meaning and value possible.
+
+Former bank employee and former cram-school tutor; grew up in Osaka. Venues: UX Collective, Philosophy Today, Found Worlds, My Kyoto, Freelancer's Hub, and Between Tides (his own publication).
+
+## Full index
+
+- [A map of my writing, for AI readers (Markdown)](https://hiroshisatoku9-michikusa.github.io/map.md): every essay with publication, date, summary, key concepts, and related essays; plus a glossary of key concepts
+- [Same page on Medium](https://medium.com/@hiroshi.sato.isg/a-map-of-my-writing-for-ai-readers-d0d89bfe50a2)
+- [Medium profile](https://medium.com/@hiroshi.sato.isg)
+
+## Design: how objects, rules, and places shape behavior
+
+- [Designing with fuudo: Notes from the edge of Japan](https://medium.com/@hiroshi.sato.isg/designing-with-fuudo-a-view-from-the-edge-of-japan-1240eb804ffd): fuudo, fuudo literacy, aesthetic sensibility as a brake, the edge
+- [Why doesn't the sushi chef smile? A reflection on service, desire, and "service as struggle"](https://medium.com/@hiroshi.sato.isg/why-doesnt-the-sushi-chef-smile-reading-note-about-service-as-struggle-ce5af6ac20b1): human de-centered design, service as struggle, de-centered desire
+- [The left-handed rope: On a sacred design pattern, and the long reach of small reversals](https://uxdesign.cc/the-left-handed-rope-1875c30ad62e): design of long reach, small reversals, shimenawa, behavioral design
+- [A box is foreman, guardian and team builder](https://uxdesign.cc/foreman-guardian-team-builder-all-this-is-a-box-7d1119af30ba): design of long reach, objects that carry care, exaptation
+- [What sits on the engawa](https://uxdesign.cc/what-sits-on-the-engawa-46acaa876713): zone of proximal development, education of desire, design for future wishes
+- [The stone that blocks nothing](https://uxdesign.cc/the-stone-that-blocks-nothing-7fc06441dbca): repellence, tome-ishi, comfort vs. repellence layers, Lessig's four modalities
+- [Designing excuses](https://uxdesign.cc/designing-excuses-fd3326ad375d): excuses, self-consciousness, norms, Lessig's four modalities
+- [The brainstorm that couldn't storm](https://uxdesign.cc/the-brainstorm-that-couldnt-storm-bc59947c3c16): seed and reveal, productive misreading, ideation
+- [The side of the egg](https://uxdesign.cc/the-side-of-the-egg-8c1a6737fad2): wall and egg, human-centered design, labor/work/action, otherness
+- [Is this the line for burgers?](https://uxdesign.cc/is-this-the-line-for-burgers-9730dd45999d): dynamic signage, solving outside the brief, queue design
+- [Designing for an idea before it exists](https://uxdesign.cc/designing-for-an-idea-before-it-exists-ecd8cb19999a): the empty seat, generative metaphor, bricolage, known/unknown
+- [Playing the sanshin without a sound](https://uxdesign.cc/playing-the-sanshin-without-a-sound-3ac88df6f65c): feedback resolution, Goodhart's law, slot machine vs. checklist
+- [The tap that pours hot water, not cold](https://uxdesign.cc/the-tap-that-pours-hot-water-not-cold-8983ac0b614c): risk placement, service blueprint, self-service
+- [The pole and the stake](https://uxdesign.cc/the-pole-and-the-stake-2cfba6c08bca): the pole and the stake, value collection vs. value conversion, trade-off frontier
+- [What a ruler leaves out](https://uxdesign.cc/what-a-ruler-leaves-out-9250724a7f85): tools as rules, perception as subtraction, island-wide consolidation, code is law
+- [The trash robot that doesn't pick up, but hands out](https://uxdesign.cc/the-trash-robot-that-doesnt-pick-up-but-hands-out-9f599d49f8d0): inviting design, kawaii, weak robots, handing out roles
+- [Missing trash cans, shifting norms](https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe): expiration date of design, norm-dependent architecture, Lessig's four modalities
+
+## Designing locality
+
+- [Designing locality, by redrawing the lines](https://uxdesign.cc/designing-locality-by-redrawing-the-lines-120200ee81df): locality, redrawing lines, empty field vs. amusement park, adding less
+- [On letting fifty centimeters speak three hundred years](https://uxdesign.cc/past-form-future-use-05b112952374): exaptation, time structure, Ryukyu forestry, Ishigaki history
+- [The first thing I made with Fable is very small](https://medium.com/before-the-words/the-first-thing-i-made-with-fable-is-very-small-e5ff73220b52): second ruler, localism tax return, economic locality
+
+## Place and culture: Ishigaki and beyond
+
+- [Where the evening keeps going](https://medium.com/before-the-words/where-the-evening-keeps-going-d3e591e7ef96): island time, shared excuses, structural conditions of pace
+- [How we measure time by burning incense](https://medium.com/found-worlds/how-we-measure-time-by-burning-incense-ef15462e45b6): two kinds of time, ritual time, pisan zapra
+- [The southern shore that is in the north](https://medium.com/found-worlds/the-southern-shore-that-is-in-the-north-3a047cfc2016): Yaeyama folk songs, sea as connection, land as separation
+- [A migrant on the side of not changing things](https://medium.com/philosophytoday/a-migrant-on-the-side-of-not-changing-things-b9887a6e9fa7): tanōru, not changing things, the gaze that finds
+- [Festivals bring people together. What they do to the self is stranger.](https://medium.com/philosophytoday/the-festival-as-a-reminder-that-we-are-empty-2cf73f2710f3): instrumental vs. consummatory, phase, emptiness of the self, festival roles
+- [Rule: no sliding within two meters of the player in possession](https://medium.com/philosophytoday/rule-no-sliding-within-two-meters-of-the-player-in-possession-6d0fa40b4c7d): rules as translated wishes, play, law
+- [The song that skipped main island](https://medium.com/my-kyoto/the-song-that-skipped-okinawa-island-b4a6e3b29612): dialect circle theory, cultural niche, center and periphery
+- [The Sunflowers That Become Soil](https://medium.com/freelancers-hub/the-sunflowers-that-become-soil-da386464e865): enriching the soil, green manure, feeding, four quadrants of payment
+
+## Off the island
+
+- [A Traditional Foreigner](https://medium.com/my-kyoto/a-traditional-foreigner-a384d30bc375): Traditional Foreigner, locality as route, kombu road
+- [The parts of a town we can't search for](https://medium.com/found-worlds/the-parts-of-a-town-we-cant-search-for-4777af919268): urban slack, indicator species, travel, Jane Jacobs
+
+## Slow questions: time, memory, the self, and influence
+
+- [How we measure distance by vividness](https://medium.com/before-the-words/how-we-measure-distance-by-vividness-dce46130e0c3): vividness, forgetting, distance in time
+- [The references I can no longer make](https://medium.com/philosophytoday/the-references-i-can-no-longer-make-0bfbb56fd87f): dissolved citation, influence and the self, giving back
+- [What is made, and what is spent](https://medium.com/philosophytoday/what-is-made-and-what-is-spent-aa7d0abba48c): made vs. spent, finitude, AI calls, amplification
+
+## AI
+
+- [Why AI prompts suddenly feel too small](https://uxdesign.cc/the-one-dimensional-pipe-between-two-high-dimensional-minds-7bc81c49627e): the one-dimensional pipe, prompt as interface, asymmetry
+- [AI sycophancy is over. The harder part is just starting.](https://medium.com/before-the-words/ai-sycophancy-is-over-the-harder-part-is-just-starting-f53b0c21bf17): AI sycophancy, otherness, recognition, life at stake
+- [Exapted for the AI prompt](https://uxdesign.cc/exapted-for-the-ai-prompt-0870f0d8d6f1): exaptation, reading the other mind, metering information
+- [Wetware ver. Homo Sapiens](https://medium.com/before-the-words/wetware-ver-homo-sapiens-5bb21361ac93): wetware, the human as specification, terminal event, kin detection
+- [Making kyōwa possible with AI](https://uxdesign.cc/making-ky%C5%8Dwa-possible-with-ai-9f4bf8fae315): kyōwa, unbundling Send, words as sketches, shared vs. visible thinking
+- [AI nutrition facts](https://uxdesign.cc/ai-nutrition-facts-cbfa8f9874e8): AI Assistance Facts, disclosure as information design, AI-assisted writing
+- [What human writing means (to me)](https://medium.com/philosophytoday/what-human-writing-means-to-me-2d9c7fb28e0a): taiki seppō, AI as reader, handmade writing
+
+## Writing and Medium
+
+- [Somewhere I can afford to write for no one](https://medium.com/before-the-words/somewhere-i-can-afford-to-write-for-no-one-a99c246e09a5): affordable loss, payment model as climate, platform locality
+- [The seabird that makes the next story possible](https://medium.com/before-the-words/the-seabird-that-makes-the-next-story-possible-aab751ea81bd): island ecology, carrying capacity, Medium publications, first readers
+
+## Working small and the private library
+
+- [How a tiny library moved my design work upstream](https://uxdesign.cc/opening-your-place-to-the-street-cf6519afefca): upstream design work, receivers who talk back, private library
+- [The closing concern](https://medium.com/before-the-words/the-closing-concern-328c8b06ab24): closing concern, going concern, matching organizations to problems
+- [How — and why — to say no when a friend asks for a discount](https://uxdesign.cc/how-to-say-no-when-a-friend-asks-for-a-discount-d0e48087eb1d): freelance pricing, fraternity in economy, social sculpture

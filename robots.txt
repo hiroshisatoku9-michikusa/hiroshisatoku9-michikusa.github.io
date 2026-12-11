@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hiroshisatoku9-michikusa.github.io/sitemap.xml
